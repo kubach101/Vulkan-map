@@ -1,0 +1,4 @@
+Stwórz stronę do nauki vulkana w C. Ma być w fomie interaktywnego grafu który pokazuje połączone koncepty vulkana. Po kliknięciu na dany koncept powinien on wyświetlać swoje podkoncepty co ma pomóc ułożyć sobie całą wiedzę. Po sfocusowaniu na jakiś komponent powinien się wyświetlać opis, ewentualne grafiki i przykład kodu w C. Każdy komponent powinien mieć wskaźnik trudności. Na stronie powinna znajdować się opcja quizu i możliwość zmiany trybów: ciemny/jasny. Styl ma być minimalistyczny aby nie rozpraszać. Struktura pliku się integrować z github pages.
+
+Masz podany tutorial zarówno w formacie markdown jak i pdf. Z markdown'a bierz opisy a z pdf'a grafiki.
+Przykłady kodu polecam wziąć z tego tutoriala: https://github.com/CodesOtakuYT/codotaku_vulkan_tutorial
